@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 0eaeeb19c2f10064cb0d0edbd03c9684
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - ClickAudio: {fileID: 8300000, guid: 500cb2fd21987ac48b377c6d0b724209, type: 3}
+  - switchAudio: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
